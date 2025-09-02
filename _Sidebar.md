@@ -1,5 +1,6 @@
-### BackEnd
-- test document1
+### Project
+- 회의록
 
-### Android
-- test document2
+### BackEnd
+- [🛠️아키텍처](https://github.com/ulsan-ever/.github/wiki/BE_Architecture)
+
