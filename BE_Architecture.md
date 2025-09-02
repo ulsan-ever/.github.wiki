@@ -1,5 +1,3 @@
-# LangChat BE Architecture
-
 ### 🛠️ **Tech Stack**
 
 | Language                         | Backend      | Database      |
